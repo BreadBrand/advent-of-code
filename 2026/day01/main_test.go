@@ -15,7 +15,7 @@ func TestPart1(t *testing.T) {
 }
 
 func TestPart2(t *testing.T) {
-	if got, want := part2(example()), 0; got != want {
+	if got, want := part2(example()), 193050; got != want {
 		t.Fatalf("got %d, want %d", got, want)
 	}
 }
